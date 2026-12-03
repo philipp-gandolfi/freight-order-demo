@@ -92,7 +92,7 @@ Philipp Gandolfi set the flow, the handoff rule and the acceptance tests from mo
 
 ## License
 
-Published for review under the Gandolfi Insight company license, see [LICENSE.txt](LICENSE.txt) and [NOTICE.txt](NOTICE.txt). Any other use requires a written agreement with Gandolfi Insight.
+You may run this demo locally to evaluate it: section 9 of the Gandolfi Insight company license, see [LICENSE.txt](LICENSE.txt) and [NOTICE.txt](NOTICE.txt). Any other use requires a written agreement with Gandolfi Insight.
 
 ## Fictional case
 
