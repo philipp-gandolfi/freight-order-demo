@@ -8,6 +8,10 @@ Status: `alpha` · Python 3.13 · Runs two modules of [Control Before Scale](htt
 
 ## Try it in five minutes
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/philipp-gandolfi/freight-order-demo?quickstart=1)
+
+**No install:** open a codespace, wait until the terminal is ready (about two minutes), then run `freight-order-demo --scenario missing-customs-release`. A codespace runs on the free monthly hours of your own GitHub account.
+
 With [uv](https://docs.astral.sh/uv/), which also fetches Python 3.13 if you do not have it:
 
 ```sh
