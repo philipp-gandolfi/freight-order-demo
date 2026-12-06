@@ -2,7 +2,7 @@ NOTICE
 Freight Order Demo · Gandolfi Insight · December 2026
 
 The demo downloads Control Before Scale (https://github.com/philipp-gandolfi/control-before-scale)
-at commit 90883d405226d02b1092b5f446eacdf20e240d92 and runs two of its modules from there:
+at commit 5518a32062654de63510dc00ce22b0c8cca06503 and runs two of its modules from there:
 M03 Every Order Has a Home and M04 Every Handoff Has a Home. No module code is copied into this
 repository. Before it runs, the demo checks every module file against the kit's SHA256SUMS.txt.
 

@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 
 REPOSITORY = "philipp-gandolfi/control-before-scale"
-COMMIT = "90883d405226d02b1092b5f446eacdf20e240d92"
+COMMIT = "5518a32062654de63510dc00ce22b0c8cca06503"
 EDITION = "Edition 1.0"
 M03 = "03_Modules/M03_Every_Order_Has_a_Home/06_Technical_Package_Ed1.2/07_Reference_Implementation"
 M04 = (
