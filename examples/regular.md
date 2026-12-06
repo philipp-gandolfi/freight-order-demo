@@ -1,7 +1,7 @@
 # Freight Order Demo
 
 - Freight Order Demo · scenario: regular
-- Control Before Scale Edition 1.0, commit 90883d4: 157 module files verified against SHA256SUMS.txt
+- Control Before Scale Edition 1.0, commit 5518a32: 157 module files verified against SHA256SUMS.txt
 - Order: ORG-MODEL-RHEIN / PO-MODEL-8801 · quote Q-MODEL-2207, edition 1 · M03 order EO-MODEL-0241
 
 | # | Stage | Module | Event | Status | Evidence, owner and next step |
